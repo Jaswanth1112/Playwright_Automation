@@ -11,6 +11,7 @@ class POManager
         this.dashboardPage = new DashboardPage(this.page);
         this.myCartPage = new MyCartPage(this.page);
         this.paymentPage = new PaymentPage(this.page);  
+
     }
 
     getLoginPage()
